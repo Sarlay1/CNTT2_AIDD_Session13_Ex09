@@ -1,0 +1,7 @@
+﻿9a5ac47 Import starter-booking-app
+beff999 Characterize cancel, series conflicts, rescheduling and owner filtering
+340b5ad Extract booking API routes into server/bookings.js
+A	tests/characterization.api.test.js
+A	server/bookings.js
+M	server/index.js
+tests diff exit code = 0
